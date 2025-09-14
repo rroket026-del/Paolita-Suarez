@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sabes…</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --color1: #582B4B;
+      --color2: #8E2C4C;
+      --color3: #C2184B;
+      --color4: #F4511E;
+      --color5: #F4B400;
+    }
+    html,body{
+      height:100%;margin:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem;
+      font-family: 'Dancing Script', cursive;
+      font-style: italic;
+      background: linear-gradient(135deg, var(--color1), var(--color2), var(--color3), var(--color4), var(--color5));
+      background-size: 400% 400%;
+      animation: gradientShift 18s ease infinite;
+      color:#fff;
+    }
+
+    @keyframes gradientShift {
+      0% {background-position:0% 50%}
+      50% {background-position:100% 50%}
+      100% {background-position:0% 50%}
+    }
+
+    p{
+      max-width:900px;
+      font-size:clamp(1rem, 2.3vw, 1.6rem);
+      line-height:1.6;
+      text-shadow:0 2px 6px rgba(0,0,0,0.45);
+      margin-bottom:2rem;
+    }
+  </style>
+</head>
+<body>
+  <p>Sabes… no hay un solo momento del día en el que no piense en ti, en qué estarás haciendo, si ya comiste, si te levantaste con una sonrisa. Agradezco tu compañía y la disfruto más de lo que imaginas. Me encanta abrazarte, conocerte cada vez un poco más. Perdón si anoche pareció que te perseguía demasiado, lo único que quiero es estar contigo un día más, una noche más… así, siempre, así de repente. Me gusta lo espontáneo que puede ser todo contigo y cómo, aun sin planearlo, siempre termina saliendo bien.</p>
+
+  <iframe src="https://open.spotify.com/embed/track/7emxKrQhsONP6oDVjRrEFs?si=091d49283d1c40af" width="300" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</body>
+</html>
